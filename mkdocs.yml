@@ -1,0 +1,81 @@
+site_name: Bio-Substrate Notes — 干细胞与细胞培养笔记
+site_url: https://jeffliulab.github.io/biosubstrate-notes/
+repo_url: https://github.com/jeffliulab/biosubstrate-notes
+repo_name: jeffliulab/biosubstrate-notes
+
+theme:
+  name: material
+  language: zh
+  palette:
+    - scheme: default
+      primary: green
+      accent: green
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to dark mode
+    - scheme: slate
+      primary: green
+      accent: green
+      toggle:
+        icon: material/weather-night
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: suffix
+      languages:
+        - locale: zh
+          default: true
+          name: 中文
+          build: true
+        - locale: en
+          name: English
+          build: true
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.arithmatex:
+      generic: true
+  - toc:
+      permalink: true
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - 首页: index.md
+  - 导论:
+    - 00_Foundations/index.md
+    - 总览: 00_Foundations/Overview.md
+  - 干细胞生物学:
+    - 01_Stem_Cell_Biology/index.md
+    - 总览: 01_Stem_Cell_Biology/Overview.md
+  - 细胞培养技术:
+    - 02_Cell_Culture/index.md
+    - 总览: 02_Cell_Culture/Overview.md
+  - 神经分化与定向诱导:
+    - 03_Differentiation/index.md
+    - 总览: 03_Differentiation/Overview.md
+  - 脑类器官与组装体:
+    - 04_Organoids/index.md
+    - 总览: 04_Organoids/Overview.md
+  - 生物材料与微流控:
+    - 05_Bioengineering/index.md
+    - 总览: 05_Bioengineering/Overview.md
+  - 伦理与转化:
+    - 06_Ethics_Translation/index.md
+    - 总览: 06_Ethics_Translation/Overview.md
