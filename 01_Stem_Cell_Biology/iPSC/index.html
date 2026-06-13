@@ -1,0 +1,1803 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://jeffliulab.github.io/biosubstrate-notes/01_Stem_Cell_Biology/iPSC/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../Overview/">
+      
+      
+        
+          <link rel="alternate" href="./" hreflang="zh">
+        
+          <link rel="alternate" href="../../en/01_Stem_Cell_Biology/iPSC/" hreflang="en">
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>诱导多能干细胞 (iPSC) - Bio-Substrate Notes — 干细胞与细胞培养笔记</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="green" data-md-color-accent="green">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ipsc" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="Bio-Substrate Notes — 干细胞与细胞培养笔记" class="md-header__button md-logo" aria-label="Bio-Substrate Notes — 干细胞与细胞培养笔记" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Bio-Substrate Notes — 干细胞与细胞培养笔记
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              诱导多能干细胞 (iPSC)
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="green" data-md-color-accent="green"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="green" data-md-color-accent="green"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="选择当前语言">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="./" hreflang="zh" class="md-select__link">
+              中文
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../en/01_Stem_Cell_Biology/iPSC/" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/jeffliulab/biosubstrate-notes" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    jeffliulab/biosubstrate-notes
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../00_Foundations/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  导论
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  干细胞生物学
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../02_Cell_Culture/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  细胞培养技术
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../03_Differentiation/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  神经分化与定向诱导
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../04_Organoids/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  脑类器官与组装体
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../05_Bioengineering/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  生物材料与微流控
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../06_Ethics_Translation/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  伦理与转化
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Bio-Substrate Notes — 干细胞与细胞培养笔记" class="md-nav__button md-logo" aria-label="Bio-Substrate Notes — 干细胞与细胞培养笔记" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Bio-Substrate Notes — 干细胞与细胞培养笔记
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/jeffliulab/biosubstrate-notes" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    jeffliulab/biosubstrate-notes
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../00_Foundations/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    导论
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    导论
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../00_Foundations/Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    总览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    干细胞生物学
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    干细胞生物学
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    诱导多能干细胞 (iPSC)
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    诱导多能干细胞 (iPSC)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 直觉：把"已经定型"的细胞倒带回出厂设置
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 形式化定义
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 历史与动机
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. 重编程的机制与流程
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. 重编程的机制与流程">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-ipsc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 从体细胞到 iPSC 的路径
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 重编程在分子层做了什么
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 递送方式的演进（越来越安全）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-worked-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Worked Example：一条典型的"皮肤 → 神经元"路线
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-common-pitfalls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Common Pitfalls
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-related-concepts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Related Concepts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        References
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    总览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../02_Cell_Culture/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    细胞培养技术
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    细胞培养技术
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02_Cell_Culture/Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    总览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../03_Differentiation/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    神经分化与定向诱导
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    神经分化与定向诱导
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03_Differentiation/Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    总览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../04_Organoids/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    脑类器官与组装体
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    脑类器官与组装体
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04_Organoids/Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    总览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../05_Bioengineering/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    生物材料与微流控
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_7" id="__nav_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    生物材料与微流控
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05_Bioengineering/Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    总览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../06_Ethics_Translation/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    伦理与转化
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_8" id="__nav_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    伦理与转化
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06_Ethics_Translation/Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    总览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 直觉：把"已经定型"的细胞倒带回出厂设置
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 形式化定义
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 历史与动机
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. 重编程的机制与流程
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. 重编程的机制与流程">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-ipsc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 从体细胞到 iPSC 的路径
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 重编程在分子层做了什么
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 递送方式的演进（越来越安全）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-worked-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Worked Example：一条典型的"皮肤 → 神经元"路线
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-common-pitfalls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Common Pitfalls
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-related-concepts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Related Concepts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        References
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="ipsc">诱导多能干细胞 (iPSC) — 把成体细胞"重编程"回干细胞<a class="headerlink" href="#ipsc" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><em>2006 年 Takahashi 与 Yamanaka 只用四个转录因子，就把成体成纤维细胞逆转回多能干细胞。这项工作（Nobel 2012）让"从一小块皮肤造出神经元"成为现实，也成了类脑智能生物基质的起点。</em></p>
+<p><strong>难度</strong>：Intermediate　·　<strong>阅读时间</strong>：约 12 分钟
+<strong>前置知识</strong>：<a href="../">干细胞生物学导论</a>、<a href="../../00_Foundations/">导论</a>
+<strong>后续阅读</strong>：<a href="../../03_Differentiation/">神经分化与定向诱导</a>、<a href="../../04_Organoids/">脑类器官的生成</a></p>
+</blockquote>
+<hr />
+<p>要"用活体神经组织来计算"，第一个绕不开的问题是：<strong>神经元从哪来？</strong> 直接从人脑取活检既不现实也不道德。iPSC 给出的答案近乎魔法——从你手臂上取一点皮肤，就能"倒带"成干细胞，再"播放"成神经元。这篇讲清楚这件事为什么可能、怎么做到、以及它为什么是 <a href="../../00_Foundations/">干细胞与细胞培养</a> 整个板块的支点。</p>
+<h2 id="1">1. 直觉：把"已经定型"的细胞倒带回出厂设置<a class="headerlink" href="#1" title="Permanent link">&para;</a></h2>
+<p>先建立一个画面。把细胞的发育想象成一个小球，滚下一片叫 <strong>Waddington 表观遗传地形</strong>的山坡：受精卵在山顶，是"全能"的；随着分化，小球滚进越来越深的山谷——成了皮肤细胞、神经元、肝细胞……一旦落入某个山谷，看上去就再也回不去了。几十年里，生物学家都默认分化是一条单行道。</p>
+<p><strong>iPSC 的震撼正在于此：只要强行扳动几个"主控开关"基因，就能把小球从山谷里推回山顶。</strong> 于是一块普普通通的皮肤细胞，被"倒带"成多能干细胞，再重新分化成几乎任何细胞类型。这不只是技术突破，更改写了人们对"细胞身份是否可逆"的根本认识。</p>
+<h2 id="2">2. 形式化定义<a class="headerlink" href="#2" title="Permanent link">&para;</a></h2>
+<p>把直觉收紧。<strong>诱导多能干细胞 (induced Pluripotent Stem Cell, iPSC)</strong>，是通过<strong>强制表达一组重编程转录因子</strong>，从成体体细胞人工诱导出来的、具有<strong>多能性 (pluripotency)</strong> 的干细胞。"多能"有两层含义：能<strong>自我更新</strong>（无限增殖而不老化），又能分化为三个胚层（外、中、内胚层）的所有细胞类型。</p>
+<p>最经典的配方是 <strong>Yamanaka 四因子 (OSKM)</strong>：</p>
+<div class="arithmatex">\[
+\text{OSKM} = \{\,\textbf{O}ct3/4,\;\textbf{S}ox2,\;\textbf{K}lf4,\;\textbf{c-M}yc\,\}
+\]</div>
+<p>其中 Oct3/4 与 Sox2 是多能性核心网络的"总开关"，Klf4 与 c-Myc 则辅助提高效率。要强调的是：重编程是一个<strong>低概率的随机事件</strong>——经典逆转录病毒法里，真正完成重编程的细胞通常不到 <span class="arithmatex">\(0.1\%\)</span>。这个"低良品率"会一路影响下游所有实验设计，后面会再提到。</p>
+<h2 id="3">3. 历史与动机<a class="headerlink" href="#3" title="Permanent link">&para;</a></h2>
+<p>这套方法的诞生，背后是一条跨越半个世纪的线索。</p>
+<ul>
+<li><strong>1962</strong>：John Gurdon 用蛙的体细胞核移植证明，分化细胞的细胞核<strong>仍保有全套基因组</strong>——也就是说，分化并没有丢掉信息，只是把某些基因"关掉"了。这为"逆转分化"埋下了理论可能。</li>
+<li><strong>2006</strong>：Kazutoshi Takahashi 与 Shinya Yamanaka 在《Cell》(126:663–676) 报告：他们从 24 个候选基因里大胆筛选，最终只用 4 个，靠逆转录病毒导入<strong>小鼠</strong>成纤维细胞，就诱导出了 iPSC。</li>
+<li><strong>2007</strong>：人源 iPSC 紧接着问世（Takahashi et al., <em>Cell</em> 131:861–872；以及 Yu et al. 用 OCT4/SOX2/NANOG/LIN28 的另一套组合）。</li>
+<li><strong>2012</strong>：Yamanaka 与 Gurdon 因此共获诺贝尔生理学或医学奖。</li>
+</ul>
+<p>动机为什么如此迫切？因为它一举绕开了胚胎干细胞 (ESC) 的两大死结：<strong>伦理争议</strong>（ESC 取自胚胎）和<strong>无法病人特异</strong>（ESC 基因型不属于患者）。iPSC 可以从任何人的皮肤或血液取得，基因型与供体完全一致——这对疾病建模、药物筛选，以及本站最关心的"造活体神经组织"，都是决定性的。</p>
+<h2 id="4">4. 重编程的机制与流程<a class="headerlink" href="#4" title="Permanent link">&para;</a></h2>
+<p>知道了"是什么、为什么"，我们来看"怎么做"，以及这件事在分子层究竟发生了什么。</p>
+<h3 id="41-ipsc">4.1 从体细胞到 iPSC 的路径<a class="headerlink" href="#41-ipsc" title="Permanent link">&para;</a></h3>
+<div class="diagram">
+<svg viewBox="0 0 760 220" xmlns="http://www.w3.org/2000/svg" font-family="Georgia, serif">
+  <circle cx="90" cy="110" r="40" fill="var(--dia-bg-card, #fff)" stroke="var(--dia-stroke, #1a1612)" stroke-width="1.5"/>
+  <text x="90" y="106" text-anchor="middle" font-size="13" fill="var(--dia-stroke, #1a1612)">成体细胞</text>
+  <text x="90" y="124" text-anchor="middle" font-size="11" fill="var(--dia-stroke-soft, #6b5f4e)">皮肤/血液</text>
+  <line x1="138" y1="110" x2="300" y2="110" stroke="var(--dia-accent, #c4673a)" stroke-width="1.5" marker-end="url(#b)"/>
+  <text x="219" y="96" text-anchor="middle" font-size="13" fill="var(--dia-accent, #c4673a)" font-weight="bold">导入 OSKM</text>
+  <text x="219" y="130" text-anchor="middle" font-size="11" fill="var(--dia-stroke-soft, #6b5f4e)">~2–3 周, 随机, 低效率</text>
+  <circle cx="360" cy="110" r="42" fill="var(--dia-accent-soft, rgba(196,103,58,.10))" stroke="var(--dia-accent, #c4673a)" stroke-width="1.5"/>
+  <text x="360" y="106" text-anchor="middle" font-size="13" fill="var(--dia-accent, #c4673a)" font-weight="bold">iPSC</text>
+  <text x="360" y="124" text-anchor="middle" font-size="11" fill="var(--dia-stroke-soft, #6b5f4e)">多能 + 自更新</text>
+  <line x1="404" y1="92" x2="560" y2="50" stroke="var(--dia-green, #4a6741)" stroke-width="1.3" marker-end="url(#c)"/>
+  <line x1="406" y1="110" x2="560" y2="110" stroke="var(--dia-green, #4a6741)" stroke-width="1.3" marker-end="url(#c)"/>
+  <line x1="404" y1="128" x2="560" y2="170" stroke="var(--dia-green, #4a6741)" stroke-width="1.3" marker-end="url(#c)"/>
+  <text x="630" y="54" text-anchor="middle" font-size="12" fill="var(--dia-green, #4a6741)">神经元 / 类器官</text>
+  <text x="630" y="114" text-anchor="middle" font-size="12" fill="var(--dia-stroke-soft, #6b5f4e)">心肌细胞</text>
+  <text x="630" y="174" text-anchor="middle" font-size="12" fill="var(--dia-stroke-soft, #6b5f4e)">肝细胞 …</text>
+  <defs>
+    <marker id="b" markerWidth="9" markerHeight="9" refX="5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--dia-accent, #c4673a)"/></marker>
+    <marker id="c" markerWidth="9" markerHeight="9" refX="5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="var(--dia-green, #4a6741)"/></marker>
+  </defs>
+</svg>
+</div>
+<p class="figure-caption">Figure 1 — iPSC 重编程：四因子把成体细胞倒带为多能态，再定向分化为任意细胞类型（含本站关心的神经元）。</p>
+
+<p>整条路线可以读成三步：<strong>取一个已分化的细胞 → 导入四因子、等它随机重编程 → 得到 iPSC，再按需分化。</strong> 真正精妙的，是中间那一步在分子层做了什么。</p>
+<h3 id="42">4.2 重编程在分子层做了什么<a class="headerlink" href="#42" title="Permanent link">&para;</a></h3>
+<p>OSKM 作为转录因子，做了两件事：一是<strong>重新点亮</strong>内源的多能性核心网络（Oct4–Sox2–Nanog 这个互相强化的环路），二是<strong>擦除</strong>体细胞原有的表观遗传记忆——把它身上的 DNA 甲基化、组蛋白修饰逐步重排回干细胞的状态。</p>
+<p>这个过程<strong>随机、分阶段、且低效</strong>：大多数细胞会卡在"部分重编程"的半路上，外表看着像、内里没到位；只有少数幸运儿一路走到稳定的多能态。理解这一点，就能理解为什么 iPSC 实验里"挑克隆"和"质控"如此关键。</p>
+<h3 id="43">4.3 递送方式的演进（越来越安全）<a class="headerlink" href="#43" title="Permanent link">&para;</a></h3>
+<p>最初用病毒把四因子塞进基因组，效率不错，却会留下"插入疤痕"和致瘤隐患。这条安全性的改良线索，几乎就是 iPSC 走向临床的历史：</p>
+<table>
+<thead>
+<tr>
+<th>方式</th>
+<th>是否整合基因组</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>逆转录病毒 / 慢病毒（经典）</td>
+<td>是</td>
+<td>效率尚可，但有插入突变与致瘤风险</td>
+</tr>
+<tr>
+<td>仙台病毒 (Sendai)</td>
+<td>否</td>
+<td>RNA 病毒，不进核，现今主流之一</td>
+</tr>
+<tr>
+<td>游离型质粒 (episomal)</td>
+<td>否</td>
+<td>无病毒，临床友好</td>
+</tr>
+<tr>
+<td>合成 mRNA / 蛋白</td>
+<td>否</td>
+<td>不留痕迹，但需反复转染</td>
+</tr>
+<tr>
+<td>小分子化合物</td>
+<td>否</td>
+<td>纯化学重编程，前沿方向</td>
+</tr>
+</tbody>
+</table>
+<p>趋势很清楚：从"整合进基因组"走向"不留痕迹"，安全性和可控性一路提升。</p>
+<h2 id="5-worked-example">5. Worked Example：一条典型的"皮肤 → 神经元"路线<a class="headerlink" href="#5-worked-example" title="Permanent link">&para;</a></h2>
+<p>把上面的原理串成一次真实的实验流程，你会更有"手感"：</p>
+<ol>
+<li><strong>取材</strong>：从供体取皮肤成纤维细胞（或更方便的外周血单核细胞）。</li>
+<li><strong>重编程</strong>：用仙台病毒导入 OSKM，铺在饲养层或基质胶上；约 2–3 周后，挑出形态像胚胎干细胞的克隆。</li>
+<li><strong>鉴定多能性</strong>：检测 NANOG / OCT4 / SSEA4 等标志物，再用畸胎瘤或三胚层分化实验确认它"真的多能"——这一步正是为了排除 §4.2 说的"部分重编程"假货。</li>
+<li><strong>定向分化</strong>：用 dual-SMAD 抑制等方案，把 iPSC 一步步推向神经外胚层 → 神经前体 → 成熟神经元（详见 <a href="../../03_Differentiation/">神经分化与定向诱导</a>）。</li>
+<li><strong>用途</strong>：这些病人特异的神经元，可以建疾病模型、筛药，也可以进一步培养成 <a href="../../04_Organoids/">脑类器官</a>，乃至接到电极上成为 <a href="/notes/wetware/01_Neuron_Networks_InVitro/Overview">体外神经元网络</a>，用于湿件计算。</li>
+</ol>
+<p>走到第 5 步，你会发现 iPSC 不是一个孤立的技术点，而是<strong>把"干细胞—分化—类器官—湿件"整条链条接通的第一环。</strong></p>
+<h2 id="6-common-pitfalls">6. Common Pitfalls<a class="headerlink" href="#6-common-pitfalls" title="Permanent link">&para;</a></h2>
+<p>下面几个坑，几乎每个做 iPSC 的实验室都踩过：</p>
+<blockquote>
+<p><strong>易错点 1：c-Myc 的致瘤性。</strong> c-Myc 是原癌基因，早期 iPSC 的致瘤率偏高。后来用无 Myc 配方或非整合递送来降低风险。</p>
+<p><strong>易错点 2：把"部分重编程"当成真 iPSC。</strong> 形态像，不等于多能。必须做标志物 + 功能（三胚层分化）的双重验证。</p>
+<p><strong>易错点 3：忽视"表观遗传记忆"与细胞系差异。</strong> 早期 iPSC 常残留供体细胞的表观痕迹，而且不同细胞系的分化倾向并不一样——做下游实验前要选系、控批次，否则结果难复现。</p>
+<p><strong>易错点 4：把 iPSC 和 ESC 完全等同。</strong> 二者高度相似，但并非全等：基因组稳定性、表观状态、分化偏好上都存在差异。</p>
+</blockquote>
+<h2 id="8-related-concepts">8. Related Concepts<a class="headerlink" href="#8-related-concepts" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>前置</strong>：<a href="../">干细胞生物学导论</a> — iPSC 是"诱导得到"的多能干细胞，与 ESC、NSC 并列。</li>
+<li><strong>后续</strong>：<a href="../../03_Differentiation/">神经分化与定向诱导</a> — 拿到 iPSC 之后，如何把它精准地变成神经元。</li>
+<li><strong>横向</strong>：<a href="../../02_Cell_Culture/">细胞培养技术与无菌操作</a> — 重编程与维持 iPSC，都高度依赖严格的培养与无菌。</li>
+<li><strong>跨板块（湿件计算）</strong>：<a href="/notes/wetware/01_Neuron_Networks_InVitro/Overview">体外神经元网络</a> — iPSC 衍生神经元，正是 DishBrain 这类系统的细胞来源之一。</li>
+<li><strong>跨板块（神经科学）</strong>：<a href="/notes/neuroscience/02_Cellular_Molecular/Neuron">神经元</a> — 重编程的终点之一，就是一个功能完整的神经元。</li>
+</ul>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Takahashi, K., &amp; Yamanaka, S. (2006). <em>Induction of Pluripotent Stem Cells from Mouse Embryonic and Adult Fibroblast Cultures by Defined Factors</em>. Cell, 126(4), 663–676.</li>
+<li>Takahashi, K., et al. (2007). <em>Induction of Pluripotent Stem Cells from Adult Human Fibroblasts by Defined Factors</em>. Cell, 131(5), 861–872.</li>
+<li>Yu, J., et al. (2007). <em>Induced Pluripotent Stem Cell Lines Derived from Human Somatic Cells</em>. Science, 318(5858), 1917–1920.</li>
+<li>The Nobel Assembly at Karolinska Institutet (2012). <em>The Nobel Prize in Physiology or Medicine 2012</em> — Gurdon &amp; Yamanaka.</li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.tracking", "navigation.indexes", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
