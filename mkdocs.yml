@@ -63,6 +63,7 @@ nav:
     - 总览: 00_Foundations/Overview.md
   - 干细胞生物学:
     - 01_Stem_Cell_Biology/index.md
+    - 诱导多能干细胞 (iPSC): 01_Stem_Cell_Biology/iPSC.md
     - 总览: 01_Stem_Cell_Biology/Overview.md
   - 细胞培养技术:
     - 02_Cell_Culture/index.md
